@@ -1,0 +1,28 @@
+{
+    "name": "hryvinskyi/magento2-storefront-preview",
+    "description": "Preview of a draft on the storefront for Magento 2: signed addresses that open a storefront page for an editor alone, drafts kept for fifteen minutes, and the TypeScript sources of the messages between the editor and its frame.",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "require": {
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
+        "hryvinskyi/magento2-clock": "^1.0",
+        "hryvinskyi/magento2-theme-assets": "^1.0.1",
+        "magento/framework": "*",
+        "magento/module-store": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Hryvinskyi\\StorefrontPreview\\": ""
+        }
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "name": "@hryvinskyi/storefront-preview-frame",
+    "description": "The frame's side of a storefront preview: hearing the editor alone, showing a newer draft in place, picking and outlining a part. Shipped as source, which the consumers' workspaces build in.",
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": ">=22.15"
+    },
+    "scripts": {
+        "check": "node node_modules/typescript/bin/tsc --noEmit -p tsconfig.json && node node_modules/typescript/bin/tsc --noEmit -p tsconfig.inner.json",
+        "test": "node --import tsx --import ./test/page-comparisons.ts --test 'src/**/*.test.ts'"
+    },
+    "devDependencies": {
+        "@happy-dom/global-registrator": "21.0.4",
+        "@types/node": "26.6.3",
+        "happy-dom": "21.0.4",
+        "tsx": "4.23.15",
+        "typescript": "7.0.2"
+    }
+}
